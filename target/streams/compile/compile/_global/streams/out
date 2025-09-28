@@ -1,0 +1,8 @@
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E007] Type Mismatch Error: /home/costescu/tema1scala/src/main/scala/Decoder.scala:157:3 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m157 |[0m  }[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m   ^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m   Found:    Unit[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m   Required: List[(main.scala.Types.Parity, main.scala.Types.Digit)][0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m longer explanation available when compiling with `-explain`[0m
+[0m[[0m[31merror[0m] [0m[0mone error found[0m

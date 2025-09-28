@@ -1,0 +1,24 @@
+[0m[[0m[0mdebug[0m] [0m[0mRunning TaskDef(test.scala.Test, org.scalatest.tools.Framework$$anon$1@1e92c40a, false, [SuiteSelector])[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mTest:[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Tipul Bit (5p):[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Codificari (5p):[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Group and runLength (10p):[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Tipul RatioInt (10p):[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Scale to one (10p):[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Scaled run length (10p):[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Paritati (5p):[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Codificari cu Run Length Scaled (5p):[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Distance (5p):[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Best match (5p):[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Find last 12 digits (10p):[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- First digit (5p):[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Check digit (1p):[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Verify code (4p):[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- Final (10p):[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mRun completed in 2 seconds, 568 milliseconds.[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mTotal number of tests run: 15[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mSuites: completed 1, aborted 0[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mTests: succeeded 15, failed 0, canceled 0, ignored 0, pending 0[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mAll tests passed.[0m[0m
+[0m[[0m[0mdebug[0m] [0m[0mPassed tests:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	test.scala.Test[0m
